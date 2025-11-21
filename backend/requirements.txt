@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+pytest
+sentence-transformers
+openai
+python-dotenv
